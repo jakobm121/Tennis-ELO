@@ -1,10 +1,10 @@
 # TLE Mapping Repair Table
 
-Generated: `2026-12-08T00:49:47Z`
+Generated: `2026-12-08T19:08:11Z`
 
 ## Summary
 
-- audit_generated_at: `2026-12-07T20:13:52+00:00`
+- audit_generated_at: `2026-12-08T19:04:53+00:00`
 - review_players: `0`
 - manual_added: `0`
 - manual_already_ok: `18`
