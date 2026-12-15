@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T06:56:01.735391+01:00",
+  "generated_at": "2026-12-15T03:52:46.351920+01:00",
   "source_odds_url": "https://raw.githubusercontent.com/jakobm121/Ai/refs/heads/main/data/tennis_odds_today.json",
-  "odds_generated_at": "2026-12-14T06:40:20.506693+01:00",
+  "odds_generated_at": "2026-12-15T02:45:30.264759+01:00",
   "ratings_generated_at": "2026-10-20T10:40:52.613642+02:00",
   "model": "match_winner_elo_shadow_v1",
   "settings": {
