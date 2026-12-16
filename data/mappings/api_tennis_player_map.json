@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T00:44:03.146319+01:00",
+  "generated_at": "2026-12-16T12:54:53.851817+01:00",
   "source_odds_url": "https://raw.githubusercontent.com/jakobm121/Ai/refs/heads/main/data/tennis_odds_today.json",
-  "odds_generated_at": "2026-12-16T00:07:54.085897+01:00",
+  "odds_generated_at": "2026-12-16T12:44:45.654032+01:00",
   "ratings_generated_at": "2026-10-20T10:40:52.613642+02:00",
   "players": {
     "2813": {
